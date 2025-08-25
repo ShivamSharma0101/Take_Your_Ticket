@@ -1,0 +1,8 @@
+.App{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(36, 36, 36, 0.7),rgba(8,0,58,0.7)), url('assets/vande-bharat-20.jpg');   
+    background-position: center ;
+    background-size: cover ;
+    color: #fff ;
+}

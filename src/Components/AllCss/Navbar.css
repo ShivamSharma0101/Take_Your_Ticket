@@ -1,0 +1,49 @@
+/* Navbar Container */
+.navbar {
+    @apply bg-gray-900 bg-opacity-75 backdrop-blur-lg fixed w-full z-50 shadow-lg;
+  }
+  
+  /* Navbar Items */
+  .navbar-ul {
+    @apply flex space-x-4;
+  }
+  
+  /* Navbar Links */
+  .navbar-ul li a {
+    @apply text-gray-300 hover:bg-gray-700 hover:text-white px-4 py-2 rounded-md transition duration-300;
+  }
+  
+  /* Active Link */
+  .navbar-ul li a.active {
+    @apply bg-gray-800 text-white font-semibold;
+  }
+  
+  /* Brand Logo */
+  .navbar-brand a {
+    @apply text-white text-xl font-bold tracking-wide hover:text-gray-300 transition duration-300;
+  }
+  
+  /* Logout Button */
+  .navbar-ul li:last-child {
+    @apply cursor-pointer text-red-400 hover:text-red-500 font-medium transition duration-300;
+  }
+  
+  /* Mobile Menu Button */
+  .mobile-menu-button {
+    @apply text-gray-400 hover:text-white p-2 rounded-md focus:outline-none;
+  }
+  
+  /* Profile Dropdown */
+  .profile-menu {
+    @apply absolute right-0 mt-2 w-48 bg-white shadow-lg rounded-md overflow-hidden ring-1 ring-black ring-opacity-5;
+  }
+  
+  .profile-menu a {
+    @apply block px-4 py-2 text-gray-700 hover:bg-gray-100;
+  }
+  
+  /* Notification Button */
+  .notification-btn {
+    @apply relative text-gray-400 hover:text-white p-2 rounded-full focus:outline-none;
+  }
+  
